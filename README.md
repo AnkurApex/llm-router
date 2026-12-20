@@ -1,5 +1,7 @@
 # LLM router: GPT-4 or Mixtral, decided in milliseconds
 
+https://github.com/user-attachments/assets/6aefe8d2-7ef1-4bf3-b503-8bf0c90dbf7f
+
 GPT-4 answers better than Mixtral, but on RouterBench it costs roughly 24 times more per question. A router looks at each question and decides which model should answer it. Think of a help desk that sends easy tickets to a junior engineer and hard ones to a senior.
 
 I trained a small router on [RouterBench](https://huggingface.co/datasets/withmartian/routerbench) (`routerbench_0shot.pkl`, 36,497 prompts across 86 tasks) and tested it against several baselines, including RouteLLM. It is served with FastAPI and shown in a Streamlit dashboard that replays test questions.
