@@ -1,0 +1,1131 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 5,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "host_missing_composition_id",
+        "severity": "error",
+        "message": "Composition host for \"compositions/hook.html\" is missing `data-composition-id`.",
+        "selector": "#scene-hook",
+        "dataAttributes": {},
+        "sourceFile": "D:\\project 2\\brag-output\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Set `data-composition-id` on every `data-composition-src` host element."
+      },
+      {
+        "code": "host_missing_composition_id",
+        "severity": "error",
+        "message": "Composition host for \"compositions/replay.html\" is missing `data-composition-id`.",
+        "selector": "#scene-replay",
+        "dataAttributes": {},
+        "sourceFile": "D:\\project 2\\brag-output\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Set `data-composition-id` on every `data-composition-src` host element."
+      },
+      {
+        "code": "host_missing_composition_id",
+        "severity": "error",
+        "message": "Composition host for \"compositions/curve.html\" is missing `data-composition-id`.",
+        "selector": "#scene-curve",
+        "dataAttributes": {},
+        "sourceFile": "D:\\project 2\\brag-output\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Set `data-composition-id` on every `data-composition-src` host element."
+      },
+      {
+        "code": "host_missing_composition_id",
+        "severity": "error",
+        "message": "Composition host for \"compositions/speed.html\" is missing `data-composition-id`.",
+        "selector": "#scene-speed",
+        "dataAttributes": {},
+        "sourceFile": "D:\\project 2\\brag-output\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Set `data-composition-id` on every `data-composition-src` host element."
+      },
+      {
+        "code": "host_missing_composition_id",
+        "severity": "error",
+        "message": "Composition host for \"compositions/outro.html\" is missing `data-composition-id`.",
+        "selector": "#scene-outro",
+        "dataAttributes": {},
+        "sourceFile": "D:\\project 2\\brag-output\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Set `data-composition-id` on every `data-composition-src` host element."
+      }
+    ],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-click-1\" is 0.01s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.01s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-reveal-1\" is 0.19s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-click-2\" is 0.01s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.01s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 9,
+    "findings": [
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-eye",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 0,
+          "top": 1419.19,
+          "right": 557.61,
+          "bottom": 1445.19,
+          "width": 557.61,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "At 35% of GPT-4-Only Cost (5,474 Prompts)",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 365.19
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 0,
+          "y": 1419.19,
+          "width": 557.61,
+          "height": 26
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-title",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 0,
+          "top": 1469.19,
+          "right": 768,
+          "bottom": 1524.19,
+          "width": 768,
+          "height": 55
+        },
+        "containerSelector": "#root",
+        "text": "Beats price-only & RouteLLM BERT",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 444.19
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 0,
+          "y": 1469.19,
+          "width": 768,
+          "height": 55
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-p1 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 27,
+          "top": 1581.88,
+          "right": 227,
+          "bottom": 1607.88,
+          "width": 200,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "Ours: Ridge gap / $",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 527.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 27,
+          "y": 1581.88,
+          "width": 200,
+          "height": 26
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-p1 > span:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1783,
+          "top": 1571.38,
+          "right": 1893,
+          "bottom": 1619.38,
+          "width": 110,
+          "height": 48
+        },
+        "containerSelector": "#root",
+        "text": "94.3%",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 539.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 1783,
+          "y": 1571.38,
+          "width": 110,
+          "height": 48
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-p2 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 27,
+          "top": 1699.88,
+          "right": 132,
+          "bottom": 1725.88,
+          "width": 105,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "Price only",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 645.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 27,
+          "y": 1699.88,
+          "width": 105,
+          "height": 26
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-p2 > span:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1783,
+          "top": 1689.38,
+          "right": 1893,
+          "bottom": 1737.38,
+          "width": 110,
+          "height": 48
+        },
+        "containerSelector": "#root",
+        "text": "92.7%",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 657.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 1783,
+          "y": 1689.38,
+          "width": 110,
+          "height": 48
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-p3 > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 27,
+          "top": 1817.88,
+          "right": 192,
+          "bottom": 1843.88,
+          "width": 165,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "RouteLLM bert",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 763.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 27,
+          "y": 1817.88,
+          "width": 165,
+          "height": 26
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-p3 > span:nth-of-type(2)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 1783,
+          "top": 1807.38,
+          "right": 1893,
+          "bottom": 1855.38,
+          "width": 110,
+          "height": 48
+        },
+        "containerSelector": "#root",
+        "text": "78.4%",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 775.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 1783,
+          "y": 1807.38,
+          "width": 110,
+          "height": 48
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10,
+        "selector": "#cur-note",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 0,
+          "top": 1905.38,
+          "right": 620,
+          "bottom": 1927.38,
+          "width": 620,
+          "height": 22
+        },
+        "containerSelector": "#root",
+        "text": "Outside GSM8K, embeddings add +2.8% at 55% cost and +2.5% at 65% cost.",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 847.38
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/curve.html",
+        "bbox": {
+          "x": 0,
+          "y": 1905.38,
+          "width": 620,
+          "height": 22
+        },
+        "firstSeen": 10,
+        "lastSeen": 12.222,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          10,
+          12.222
+        ]
+      }
+    ],
+    "duration": 20,
+    "samples": [
+      1.111,
+      3.333,
+      5.556,
+      7.778,
+      10,
+      12.222,
+      14.444,
+      16.667,
+      18.889,
+      19.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.17:1; WCAG AA requires 3:1.",
+        "text": "hellaswag (n=150)",
+        "fg": "rgb(0,0,0)",
+        "bg": "rgb(15,23,41)",
+        "ratio": 1.17,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(100,100,100)",
+        "large": true,
+        "selector": "#task-1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/replay.html",
+        "bbox": {
+          "x": 45.4656982421875,
+          "y": 335,
+          "width": 272,
+          "height": 35
+        },
+        "time": 5.556,
+        "times": [
+          5.556
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.111,
+      5.556,
+      10,
+      14.444,
+      18.889
+    ],
+    "checked": 32,
+    "passed": 31
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"RouterBench · 5,474 Test Prompts\" renders at 22 px for 2.75 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "RouterBench · 5,474 Test Prompts",
+        "selector": "#hook-badge",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 23,
+          "y": 11.93,
+          "width": 472.33,
+          "height": 29
+        },
+        "time": 0.25,
+        "times": [
+          0.25
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 2.75,
+        "elements": [
+          {
+            "selector": "#hook-badge",
+            "text": "RouterBench · 5,474 Test Prompts",
+            "fontPx": 22,
+            "time": 0.25,
+            "seconds": 2.75
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Trained cost-aware routing between GPT-4 and Mixtral-8x7B\" (10 words) is on screen 2.46 s (±0.01 s), under its 2.63 s floor: hold it about 0.5 s + 0.3 s a word (3.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Trained cost-aware routing between GPT-4 and Mixtral-8x7B",
+        "selector": "#hook-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 317.41,
+          "width": 777,
+          "height": 36
+        },
+        "time": 0.539,
+        "words": 10,
+        "seconds": 2.461,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 0.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.5,
+            "opacity": 0.49,
+            "heightPx": 36
+          },
+          {
+            "time": 0.625,
+            "opacity": 0.83,
+            "heightPx": 36
+          },
+          {
+            "time": 0.75,
+            "opacity": 0.99,
+            "heightPx": 36
+          },
+          {
+            "time": 0.875,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 1,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 2.5,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 2.625,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 2.75,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 2.875,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 3,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.25,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"Reset counters and replay\" at 21 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Reset counters and replay",
+        "selector": "#rep-btn",
+        "dataAttributes": {},
+        "sourceFile": "compositions/replay.html",
+        "bbox": {
+          "x": 1650,
+          "y": 14.94,
+          "width": 242,
+          "height": 25
+        },
+        "time": 3.25,
+        "times": [
+          3.25,
+          4,
+          4.375,
+          4.625,
+          4.875,
+          5.25,
+          5.625,
+          5.625,
+          5.875,
+          5.875
+        ],
+        "fontPx": 20.68,
+        "floorPx": 28,
+        "seconds": 5.25,
+        "elements": [
+          {
+            "selector": "#rep-btn",
+            "text": "Reset counters and replay",
+            "fontPx": 20.68,
+            "time": 3.25,
+            "seconds": 5.25
+          },
+          {
+            "selector": "#kpi-1 > div:nth-of-type(1)",
+            "text": "Sent to GPT-4",
+            "fontPx": 22,
+            "time": 4,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#kpi-2 > div:nth-of-type(1)",
+            "text": "Cost vs GPT-4-only",
+            "fontPx": 22,
+            "time": 4.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#kpi-3 > div:nth-of-type(1)",
+            "text": "Quality vs GPT-4-only",
+            "fontPx": 22,
+            "time": 4.625,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#kpi-4 > div:nth-of-type(1)",
+            "text": "Saved (500-q replay)",
+            "fontPx": 22,
+            "time": 4.875,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.tasks-hdr",
+            "text": "Routing by Task",
+            "fontPx": 22,
+            "time": 5.25,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#task-1 > span:nth-of-type(1)",
+            "text": "hellaswag (n=150)",
+            "fontPx": 26,
+            "time": 5.625,
+            "seconds": 2.875
+          },
+          {
+            "selector": "span.tag-gpt4",
+            "text": "100% → gpt-4-1106-preview",
+            "fontPx": 26,
+            "time": 5.625,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#task-2 > span:nth-of-type(1)",
+            "text": "grade-school-math (n=99)",
+            "fontPx": 26,
+            "time": 5.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "span.tag-mixtral",
+            "text": "0% GPT-4 · 100% → mistralai/mixtral-8x7b-chat",
+            "fontPx": 26,
+            "time": 5.875,
+            "seconds": 2.625
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"Ours (short prompt)\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Ours (short prompt)",
+        "selector": "#b1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/speed.html",
+        "bbox": {
+          "x": 0,
+          "y": 162,
+          "width": 209,
+          "height": 26
+        },
+        "time": 13,
+        "times": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13.5,
+          13.5
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 4,
+        "elements": [
+          {
+            "selector": "#b1 > div:nth-of-type(1)",
+            "text": "Ours (short prompt)",
+            "fontPx": 24,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#b2 > div:nth-of-type(1)",
+            "text": "Ours (RouterBench, left-trunc)",
+            "fontPx": 24,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#b3 > div:nth-of-type(1)",
+            "text": "RouteLLM bert (CPU)",
+            "fontPx": 24,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#b4 > div:nth-of-type(1)",
+            "text": "Gemini Prompt Router (API)",
+            "fontPx": 24,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#b1 > div:nth-of-type(3)",
+            "text": "7.8 ms",
+            "fontPx": 26,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#b2 > div:nth-of-type(3)",
+            "text": "25.4 ms",
+            "fontPx": 26,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#b3 > div:nth-of-type(3)",
+            "text": "177.9 ms",
+            "fontPx": 26,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#b4 > div:nth-of-type(3)",
+            "text": "634.0 ms",
+            "fontPx": 26,
+            "time": 13,
+            "seconds": 4
+          },
+          {
+            "selector": "#sp-term > span:nth-of-type(1)",
+            "text": "POST /route · \"What is 17 * 23?\"",
+            "fontPx": 26,
+            "time": 13.5,
+            "seconds": 3.5
+          },
+          {
+            "selector": "span.resp",
+            "text": "→ Mixtral · 11.0 ms server",
+            "fontPx": 26,
+            "time": 13.5,
+            "seconds": 3.5
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"95.7% of GPT-4 quality · 41% of the cost · 25.4 ms\" (11 words) is on screen 2.67 s (±0.01 s), under the 2.85 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "95.7% of GPT-4 quality · 41% of the cost · 25.4 ms",
+        "selector": "#out-stats",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 0,
+          "y": 140.74,
+          "width": 1000,
+          "height": 45
+        },
+        "time": 17.336,
+        "words": 11,
+        "seconds": 2.668,
+        "floorSeconds": 2.85,
+        "measured": [
+          {
+            "time": 17,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.375,
+            "opacity": 0.7,
+            "heightPx": 45
+          },
+          {
+            "time": 17.5,
+            "opacity": 0.98,
+            "heightPx": 45
+          },
+          {
+            "time": 17.625,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 17.75,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.5,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.625,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.75,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.875,
+            "opacity": 1,
+            "heightPx": 45
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"all-MiniLM-L6-v2 + Ridge · FastAPI + Streamli...\" renders at 26 px for 2.38 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "all-MiniLM-L6-v2 + Ridge · FastAPI + Streamlit · RouterBench",
+        "selector": "#out-stack",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 31,
+          "y": 234.24,
+          "width": 668,
+          "height": 29
+        },
+        "time": 17.625,
+        "times": [
+          17.625
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 2.375,
+        "elements": [
+          {
+            "selector": "#out-stack",
+            "text": "all-MiniLM-L6-v2 + Ridge · FastAPI + Streamlit · RouterBench",
+            "fontPx": 26,
+            "time": 17.625,
+            "seconds": 2.375
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 160
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

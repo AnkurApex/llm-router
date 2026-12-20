@@ -1,0 +1,64 @@
+<template>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    #root {
+      width: 1920px;
+      height: 1080px;
+      background: #0B0F17;
+      color: #F8FAFC;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 140px;
+    }
+    .logo {
+      font-size: 92px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #F8FAFC;
+      margin-bottom: 28px;
+    }
+    .stats {
+      font-family: Consolas, monospace;
+      font-size: 34px;
+      color: #34D399;
+      margin-bottom: 36px;
+    }
+    .stack {
+      font-size: 28px;
+      color: #CBD5E1;
+      background: #111827;
+      border: 1px solid #1F2937;
+      padding: 14px 30px;
+      border-radius: 999px;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="outro"
+    data-start="0"
+    data-duration="4"
+    data-width="1920"
+    data-height="1080"
+  >
+    <h1 id="out-logo" class="logo">LLM Router</h1>
+    <div id="out-stats" class="stats">
+      95.7% of GPT-4 quality · 41% of the cost · 25.4 ms
+    </div>
+    <div id="out-stack" class="stack">
+      all-MiniLM-L6-v2 + Ridge · FastAPI + Streamlit · RouterBench
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#out-logo", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0.06);
+    tl.fromTo("#out-stats", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.44, ease: "power2.out" }, 0.1);
+    tl.fromTo("#out-stack", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.44, ease: "power2.out" }, 0.31);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["outro"] = tl;
+    tl.seek(0);
+  </script>
+</template>

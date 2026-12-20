@@ -1,0 +1,11 @@
+pandas
+pyarrow
+huggingface_hub
+scikit-learn
+sentence-transformers
+matplotlib
+google-genai
+fastapi
+uvicorn
+streamlit
+requests

@@ -1,0 +1,2 @@
+Built a trained LLM router (MiniLM + Ridge) on RouterBench: 95.7% of GPT-4 quality at 41% of the cost, routed in 25.4 ms with a FastAPI + Streamlit replay dashboard.
+

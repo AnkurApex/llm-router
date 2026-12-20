@@ -1,0 +1,72 @@
+<template>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    #root {
+      width: 1920px;
+      height: 1080px;
+      background: #0B0F17;
+      color: #F8FAFC;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 100px 140px;
+      text-align: center;
+    }
+    .badge {
+      font-family: Consolas, monospace;
+      font-size: 28px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #93C5FD;
+      background: #172554;
+      border: 1px solid #1D4ED8;
+      padding: 10px 22px;
+      border-radius: 999px;
+      margin-bottom: 42px;
+    }
+    .headline {
+      font-size: 86px;
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #F8FAFC;
+      max-width: 1400px;
+      margin-bottom: 36px;
+    }
+    .accent {
+      color: #60A5FA;
+    }
+    .sub {
+      font-size: 32px;
+      color: #CBD5E1;
+      font-weight: 400;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="hook"
+    data-start="0"
+    data-duration="3.5"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="hook-badge" class="badge">RouterBench · 5,474 Test Prompts</div>
+    <h1 id="hook-title" class="headline">
+      Stop paying <span class="accent">GPT-4</span> prices for every prompt.
+    </h1>
+    <p id="hook-sub" class="sub">
+      Trained cost-aware routing between GPT-4 and Mixtral-8x7B
+    </p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-badge", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.06);
+    tl.fromTo("#hook-title", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.56, ease: "power3.out" }, 0.22);
+    tl.fromTo("#hook-sub", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, 0.52);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["hook"] = tl;
+    tl.seek(0);
+  </script>
+</template>

@@ -1,0 +1,54 @@
+﻿
+== ALL rows (quality as % of strong-only, at equal cost) ==
+cost=35%  yours gap/$  94.3% [93.6%, 95.1%]
+cost=35%  cost-only    92.7% [91.8%, 93.7%]
+cost=35%  yours gap    91.3% [90.5%, 92.2%]
+cost=35%  DIFF yours gap/$ - cost-only: +1.7% [+0.8%, +2.4%]
+
+cost=45%  yours gap/$  96.3% [95.8%, 96.8%]
+cost=45%  cost-only    96.4% [96.0%, 96.9%]
+cost=45%  yours gap    93.3% [92.6%, 94.2%]
+cost=45%  DIFF yours gap/$ - cost-only: -0.1% [-0.4%, +0.1%]
+
+cost=55%  yours gap/$  97.1% [96.6%, 97.5%]
+cost=55%  cost-only    97.0% [96.6%, 97.4%]
+cost=55%  yours gap    94.5% [93.8%, 95.2%]
+cost=55%  DIFF yours gap/$ - cost-only: +0.1% [-0.2%, +0.5%]
+
+cost=65%  yours gap/$  97.7% [97.3%, 98.0%]
+cost=65%  cost-only    97.6% [97.3%, 98.0%]
+cost=65%  yours gap    95.6% [94.9%, 96.3%]
+cost=65%  DIFF yours gap/$ - cost-only: +0.0% [-0.3%, +0.4%]
+
+
+== WITHOUT GSM8K (quality as % of strong-only, at equal cost) ==
+cost=55%  yours gap/$  92.9% [91.5%, 94.0%]
+cost=55%  cost-only    90.0% [88.9%, 91.2%]
+cost=55%  yours gap    91.0% [89.9%, 92.2%]
+cost=55%  DIFF yours gap/$ - cost-only: +2.8% [+2.0%, +3.8%]
+
+cost=65%  yours gap/$  96.3% [95.5%, 97.2%]
+cost=65%  cost-only    93.8% [92.8%, 95.0%]
+cost=65%  yours gap    93.8% [92.8%, 94.9%]
+cost=65%  DIFF yours gap/$ - cost-only: +2.5% [+1.7%, +3.3%]
+
+cost=75%  yours gap/$  98.3% [97.6%, 98.9%]
+cost=75%  cost-only    97.3% [96.5%, 98.1%]
+cost=75%  yours gap    95.8% [95.0%, 96.6%]
+cost=75%  DIFF yours gap/$ - cost-only: +1.0% [+0.4%, +1.7%]
+
+cost=85%  yours gap/$  99.3% [98.8%, 99.7%]
+cost=85%  cost-only    99.5% [99.1%, 99.9%]
+cost=85%  yours gap    97.9% [97.2%, 98.5%]
+cost=85%  DIFF yours gap/$ - cost-only: -0.2% [-0.6%, +0.2%]
+
+== yours gap/$ vs rule (GSM8K->Mixtral, rest->GPT-4), at the rule's cost ==
+rule: quality 96.6% at 50% cost
+router quality at same cost minus rule quality: +0.1% [-0.2%, +0.3%]
+
+== within-task gain over random at 50% GPT-4 calls (yours gap) ==
+hellaswag                  n= 1553  gain over random (quality points): +0.0374 [+0.0235, +0.0520]
+grade-school-math          n= 1053  gain over random (quality points): +0.0023 [-0.0052, +0.0100]
+mmlu-professional-law      n=  251  gain over random (quality points): +0.0032 [-0.0259, +0.0339]
+arc-challenge              n=  239  gain over random (quality points): -0.0018 [-0.0251, +0.0188]
+winogrande                 n=  184  gain over random (quality points): +0.0330 [-0.0054, +0.0707]

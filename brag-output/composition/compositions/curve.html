@@ -1,0 +1,123 @@
+<template>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    #root {
+      width: 1920px;
+      height: 1080px;
+      background: #0B0F17;
+      color: #F8FAFC;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      padding: 80px 120px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .chart-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .chart-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+    }
+    .right {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .eyebrow {
+      font-family: Consolas, monospace;
+      font-size: 28px;
+      color: #93C5FD;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .title {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #F8FAFC;
+    }
+    .pill {
+      background: #111827;
+      border: 1px solid #1F2937;
+      border-radius: 14px;
+      padding: 22px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pill-ours {
+      border-color: #3B82F6;
+      background: #172554;
+    }
+    .pill-name {
+      font-size: 28px;
+      font-weight: 600;
+      color: #F8FAFC;
+    }
+    .pill-val {
+      font-family: Consolas, monospace;
+      font-size: 36px;
+      font-weight: 700;
+      color: #34D399;
+    }
+    .pill-muted { color: #CBD5E1; }
+    .note {
+      font-size: 28px;
+      color: #CBD5E1;
+      line-height: 1.4;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="curve"
+    data-start="0"
+    data-duration="5.6"
+    data-width="1920"
+    data-height="1080"
+  >
+    <div id="cur-img" class="chart-card">
+      <img src="assets/final_curve.png" alt="RouterBench test set cost vs quality curve" />
+    </div>
+    <div class="right">
+      <div id="cur-eye" class="eyebrow">At 35% of GPT-4-Only Cost (5,474 Prompts)</div>
+      <h2 id="cur-title" class="title">Beats price-only &amp; RouteLLM BERT</h2>
+      <div id="cur-p1" class="pill pill-ours">
+        <span class="pill-name">Ours: Ridge gap / $</span>
+        <span class="pill-val">94.3%</span>
+      </div>
+      <div id="cur-p2" class="pill">
+        <span class="pill-name">Price only</span>
+        <span class="pill-val pill-muted">92.7%</span>
+      </div>
+      <div id="cur-p3" class="pill">
+        <span class="pill-name">RouteLLM bert</span>
+        <span class="pill-val pill-muted">78.4%</span>
+      </div>
+      <p id="cur-note" class="note">
+        Outside GSM8K, embeddings add +2.8% at 55% cost and +2.5% at 65% cost.
+      </p>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cur-img", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0.06);
+    tl.fromTo("#cur-eye", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.38, ease: "power2.out" }, 0.19);
+    tl.fromTo("#cur-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.44, ease: "power2.out" }, 0.35);
+    tl.fromTo("#cur-p1", { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.38, ease: "power3.out" }, 0.69);
+    tl.fromTo("#cur-p2", { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.38, ease: "power3.out" }, 1.06);
+    tl.fromTo("#cur-p3", { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.38, ease: "power3.out" }, 1.44);
+    tl.fromTo("#cur-note", { opacity: 0 }, { opacity: 1, duration: 0.44, ease: "power2.out" }, 1.81);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["curve"] = tl;
+    tl.seek(0);
+  </script>
+</template>

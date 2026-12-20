@@ -1,0 +1,123 @@
+<template>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    #root {
+      width: 1920px;
+      height: 1080px;
+      background: #0B0F17;
+      color: #F8FAFC;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      padding: 90px 130px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 40px;
+    }
+    .title {
+      font-size: 56px;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .accent { color: #34D399; }
+    .terminal {
+      background: #111827;
+      border: 1px solid #1F2937;
+      border-radius: 16px;
+      padding: 28px 34px;
+      font-family: Consolas, monospace;
+      font-size: 28px;
+      color: #E2E8F0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .resp { color: #34D399; font-weight: 700; }
+    .bars {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 420px 1fr 220px;
+      align-items: center;
+      gap: 24px;
+    }
+    .bar-label {
+      font-size: 28px;
+      color: #F8FAFC;
+      font-weight: 600;
+    }
+    .bar-track {
+      height: 28px;
+      background: #1E293B;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 8px;
+      transform-origin: left center;
+    }
+    .fill-ours { width: 8%; background: #34D399; }
+    .fill-bert { width: 28%; background: #60A5FA; }
+    .fill-gemini { width: 100%; background: #F97316; }
+    .bar-ms {
+      font-family: Consolas, monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #F8FAFC;
+      text-align: right;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="speed"
+    data-start="0"
+    data-duration="5"
+    data-width="1920"
+    data-height="1080"
+  >
+    <h2 id="sp-title" class="title">
+      Decided locally in <span class="accent">25.4 ms</span> — 25× faster than an LLM
+    </h2>
+    <div id="sp-term" class="terminal">
+      <span>POST /route · "What is 17 * 23?"</span>
+      <span class="resp">→ Mixtral · 11.0 ms server</span>
+    </div>
+    <div class="bars">
+      <div id="b1" class="bar-row">
+        <div class="bar-label">Ours (short prompt)</div>
+        <div class="bar-track"><div id="bf1" class="bar-fill fill-ours" style="width: 4%"></div></div>
+        <div class="bar-ms">7.8 ms</div>
+      </div>
+      <div id="b2" class="bar-row">
+        <div class="bar-label">Ours (RouterBench, left-trunc)</div>
+        <div class="bar-track"><div id="bf2" class="bar-fill fill-ours"></div></div>
+        <div class="bar-ms">25.4 ms</div>
+      </div>
+      <div id="b3" class="bar-row">
+        <div class="bar-label">RouteLLM bert (CPU)</div>
+        <div class="bar-track"><div id="bf3" class="bar-fill fill-bert"></div></div>
+        <div class="bar-ms">177.9 ms</div>
+      </div>
+      <div id="b4" class="bar-row">
+        <div class="bar-label">Gemini Prompt Router (API)</div>
+        <div class="bar-track"><div id="bf4" class="bar-fill fill-gemini"></div></div>
+        <div class="bar-ms">634.0 ms</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sp-title", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.44, ease: "power3.out" }, 0.06);
+    tl.fromTo("#sp-term", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.44, ease: "power2.out" }, 0.44);
+    tl.fromTo("#bf1", { scaleX: 0 }, { scaleX: 1, duration: 0.44, ease: "power2.out" }, 0.88);
+    tl.fromTo("#bf2", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 1.06);
+    tl.fromTo("#bf3", { scaleX: 0 }, { scaleX: 1, duration: 0.56, ease: "power2.out" }, 1.25);
+    tl.fromTo("#bf4", { scaleX: 0 }, { scaleX: 1, duration: 0.69, ease: "power2.out" }, 1.44);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["speed"] = tl;
+    tl.seek(0);
+  </script>
+</template>
